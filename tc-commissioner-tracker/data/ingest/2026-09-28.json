@@ -1,0 +1,1011 @@
+{
+  "meeting": {
+    "id": "2026-09-28",
+    "date": "2026-09-28",
+    "type": "regular",
+    "time": "6:00 PM",
+    "attendees": [
+      "mccall",
+      "chapman",
+      "chappell",
+      "dalton",
+      "mckelvey"
+    ],
+    "audienceSize": 40,
+    "duration": "3 hours 34 minutes",
+    "tldr": "The Board approved a variance that lets Duke Energy build a 330-foot communications tower on Old Hendersonville Highway, which is above the county's 180-foot limit. It also adopted a preliminary resolution to negotiate up to $40 million in limited obligation bonds for the new courthouse, approved revised payment terms for Connestee Fire Rescue, and approved the consent agenda, which included grant applications for the Brevard High School sewer and pump station project. The Board held public hearings on the tower, the courthouse financing and a CDBG-I grant application for the high school sewer, and heard updates on school and county capital projects and on the Hazard Mitigation Grant Program. Most public comments opposed the Sheriff's Office's Flock license plate reader cameras.",
+    "keyVotes": [
+      {
+        "description": "Approved variance (Permit No. 27-01-TE) for Duke Energy to build a 330-foot telecommunications tower, above the ordinance's 180-foot limit",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "chapman",
+        "background": "In a quasi-judicial hearing, Duke Energy asked for a variance from Section 18.9 of the Telecommunications Tower Ordinance to build a 330-foot self-supporting tower (a 320-foot structure plus a 10-foot lightning rod) at its substation site on Old Hendersonville Highway. Planning Director Ashley Minery reported that the Planning Board had to deny the permit because of the height but unanimously stated its support for a variance. Duke Energy's attorney Daniel Peterson and expert witnesses Joel Widmer (Burns & McDonnell) and Patrick Bernier (Duke Energy) testified that the low elevation of the site and microwave line-of-sight needs required the height, and that otherwise at least two shorter towers on other parcels would be needed.",
+        "discussion": "Before the hearing, Vice Chair Chapman and Commissioner McKelvey disclosed that they had received emails but had not responded, and Commissioner Dalton disclosed conversations with the Planning Board. No conflicts were reported. Vice Chair Chapman asked about transmission strength, nighttime lighting, removal of the water tank, icing and maintenance, the propane tank for backup power, the construction timeline, and whether approval would affect future variance requests (the Manager said it would not). Commissioner McKelvey asked how many towers would be needed if the variance were denied and whether fieldwork had been done. Commissioner Dalton asked why the tower was not placed at a higher point on the property. Commissioner Chappell asked about the FCC and FAA determinations. Chair McCall asked whether the Planning Board had seen the same presentation and what the tower would do for the County. When making the motion, Commissioner Chappell stated that the applicant had addressed the four variance criteria. Vice Chair Chapman said approval would increase resiliency after Hurricane Helene, and Commissioner McKelvey said one tower was preferable to several towers of up to 180 feet across the mountaintops.",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 9
+      },
+      {
+        "description": "Entered closed session to consult with the County Attorney (N.C.G.S. § 143-318.11(a)(3))",
+        "result": "Unanimous",
+        "mover": "mccall",
+        "seconder": "chappell",
+        "background": "The Board went into closed session at 7:20 p.m. to consult with the County Attorney on a privileged matter. In closed session it directed staff on how to proceed.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 13
+      },
+      {
+        "description": "Left closed session",
+        "result": "Unanimous",
+        "mover": "mccall",
+        "seconder": "chapman",
+        "background": "The Board voted to leave closed session at 7:40 p.m. and returned to open session at 7:45 p.m.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 13
+      },
+      {
+        "description": "Sealed the closed session minutes",
+        "result": "Unanimous",
+        "mover": "mccall",
+        "seconder": "dalton",
+        "background": "The closed session minutes are sealed until opening them would no longer frustrate the purpose of the closed session.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 13
+      },
+      {
+        "description": "Approved the agenda",
+        "result": "Unanimous",
+        "mover": "mckelvey",
+        "seconder": "chappell",
+        "background": "There were no changes to the agenda.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 15
+      },
+      {
+        "description": "Approved the consent agenda, including $1 million grant application resolutions for the Brevard High School sewer project",
+        "result": "Unanimous",
+        "mover": "consent agenda",
+        "seconder": "consent agenda",
+        "background": "The consent agenda included: minutes of August 24, 2026; the August tax report (releases of $19,251.79 and refunds of $1,607.05); resolutions applying for $1 million from the NCDEQ Division of Water Infrastructure and $1 million in CDBG-I funding for the Brevard High School sewer improvements; donation of surplus audio-visual equipment to Transylvania County Schools (Resolution #33-2026); a $3,000 American Lung Association grant application for the Health Department; $30,000 from assigned fund balance for security changes at the Building, Permitting & Enforcement office; $7,150 from DOJ Equitable Sharing funds for Sheriff's Office software; acceptance of $105,000 in state-funded $1,750 bonuses for 60 law enforcement officers; a $5 fee for printed vehicle registration cards; an updated drug and alcohol policy for the Transportation Department; two out-of-state travel requests; and a reduced October–December meeting schedule (October 26, November 23 and December 14, plus a December 7 organizational meeting).",
+        "discussion": "",
+        "passed": true,
+        "consent": true,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 15
+      },
+      {
+        "description": "Reappointed Alan Mercaldo to a second term on the Brevard Board of Adjustment and Appeal",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "dalton",
+        "background": "Mr. Mercaldo holds the seat for county residents of Brevard's extraterritorial jurisdiction (ETJ), and his term expired at the end of September. City Planning Director Paul Ray recommended reappointing him. The County's alternate seat remains vacant.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 24
+      },
+      {
+        "description": "Reappointed Erik Rasmussen and Jessica Hughey to the Parks and Recreation Commission and directed staff to keep advertising the vacancies",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "mckelvey",
+        "background": "Three terms expired at the end of June. Greg Cochran had served two full terms and could not be reappointed, and John Felty resigned, which leaves two vacancies that staff is recruiting for.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 24
+      },
+      {
+        "description": "Approved amended payment terms with Connestee Fire Rescue: monthly reimbursement with documentation for at least 18 months",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "dalton",
+        "background": "Finance Director Meagan O'Neal presented the amendment. At its June 22, 2026 meeting, the Board had received third-party audit results for Connestee Fire Rescue that included a disclaimer of opinion. The amendment replaces quarterly payments with monthly reimbursements backed by bank and credit card statements, check registers, general ledger reports and debt payment documentation, for at least 18 months and until the department receives an unmodified audit opinion (the FY 2027 audit at the earliest). Staff had held four meetings with the department.",
+        "discussion": "In response to an unattributed question, Ms. O'Neal confirmed that the department understood and agreed to the terms, had approved the amendment at its September meeting, and had appointed new officers.",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 25
+      },
+      {
+        "description": "Approved the Hazard Mitigation Grant Program staff recommendation confirming Kevin Shook and Cameron Sexton as designated signing agents",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "mckelvey",
+        "background": "Emergency Management Director Kevin Shook reported that 32 applications were submitted after Hurricane Helene and 11 applicants have been found eligible. If all 11 property owners accept acquisition, the County would lose an estimated $10,730.08 a year in tax revenue and would have to maintain the deed-restricted properties permanently. The Manager recommended confirming Mr. Shook as primary and Communications Director Cameron Sexton as secondary agent to sign documents.",
+        "discussion": "In response to an unattributed question about who would own the acquired properties, Mr. Shook explained that the State may transfer properties inside a municipality to that municipality. He noted that three parcels are in the City of Brevard.",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 26
+      },
+      {
+        "description": "Adopted preliminary resolution to negotiate up to $40 million in installment financing (limited obligation bonds) for the new courthouse",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "chapman",
+        "background": "Finance Director Meagan O'Neal presented the resolution after a public hearing held earlier in the meeting. It authorizes the County Manager and Finance Director to negotiate a contract of up to $40 million with the Land of Waterfalls Financing Corporation for a new courthouse at 120 Public Safety Way, apply to the Local Government Commission, and retain bond counsel, a municipal advisor, an underwriter and a trustee. This would be the County's first limited obligation bond issue, with the final resolution expected in October, pricing in November and issuance in December.",
+        "discussion": "Commissioner Dalton noted that the courthouse project and how to finance it had been discussed at length during the spring budget process, and said the resolution was the next step toward completing the project.",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 27
+      },
+      {
+        "description": "Resubmitted the Board's previous federal legislative goals to the NCACC",
+        "result": "Unanimous",
+        "mover": "chappell",
+        "seconder": "dalton",
+        "background": "The NCACC asks counties for federal legislative goal proposals every two years, due October 2. The Manager reviewed the Board's earlier goals: fair market rent methodology, PILT funding, school resource officers, government shutdowns, preventative programs, the Stepping Up Initiative, broadband as a utility, and fully funded mandates. She also gave an update on SNAP payment error rate provisions in the 2026 Farm Bill.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 31
+      },
+      {
+        "description": "Adjourned the meeting at 9:34 p.m.",
+        "result": "Unanimous",
+        "mover": "mccall",
+        "seconder": "chappell",
+        "background": "Adjourned with no further business.",
+        "discussion": "",
+        "passed": true,
+        "consent": false,
+        "votes": {
+          "ayes": [
+            "mccall",
+            "chapman",
+            "chappell",
+            "dalton",
+            "mckelvey"
+          ],
+          "nays": [],
+          "abstained": [],
+          "absent": []
+        },
+        "page": 32
+      }
+    ],
+    "commissionerActivity": {
+      "mccall": {
+        "topics": [
+          {
+            "text": "Went over the four state-law criteria the Board had to weigh in deciding the Duke Energy tower height variance.",
+            "categories": [
+              "governance",
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Asked whether Duke Energy had made the same presentation to the Planning Board.",
+            "categories": [
+              "infrastructure",
+              "governance"
+            ]
+          },
+          {
+            "text": "Asked Duke Energy to explain how the proposed 330-foot tower would benefit Transylvania County.",
+            "categories": [
+              "infrastructure",
+              "safety"
+            ]
+          },
+          {
+            "text": "Asked Planning Director Ashley Minery whether any information the Planning Board heard had not come up at the hearing and would help the Board decide.",
+            "categories": [
+              "governance",
+              "infrastructure"
+            ]
+          }
+        ],
+        "motionsMade": 4,
+        "motionsSeconded": 0,
+        "externalRoles": []
+      },
+      "chapman": {
+        "topics": [
+          {
+            "text": "Disclosed that he had received emails about the tower variance case and had not replied to them.",
+            "categories": [
+              "governance"
+            ]
+          },
+          {
+            "text": "Asked whether the new tower's signal would be about as strong as the existing system's or much stronger.",
+            "categories": [
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Asked how the tower would be lit at night, recalling an earlier tower that used blinking white lights.",
+            "categories": [
+              "infrastructure",
+              "environment"
+            ]
+          },
+          {
+            "text": "Asked whether the existing substation water tank would be removed or kept for fire suppression.",
+            "categories": [
+              "infrastructure",
+              "safety"
+            ]
+          },
+          {
+            "text": "Asked how long construction would take and when the tower would be working if the variance were approved.",
+            "categories": [
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Asked the engineer to respond to public concerns about ice on the tower and ongoing maintenance.",
+            "categories": [
+              "infrastructure",
+              "safety"
+            ]
+          },
+          {
+            "text": "Asked about the planned propane tank and whether it would supply backup power if the electricity went out.",
+            "categories": [
+              "infrastructure",
+              "safety"
+            ]
+          },
+          {
+            "text": "Asked the County Manager whether approving the variance would affect future variance requests or change the ordinance.",
+            "categories": [
+              "governance"
+            ]
+          },
+          {
+            "text": "Said approving the variance would increase resiliency, which the Board had been trying to advance since Hurricane Helene, and that better communications for law enforcement and EMS deserved serious consideration.",
+            "categories": [
+              "safety",
+              "recovery",
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Noted that the Brevard High School pump station had been identified as critical, asked how the County would deal with it if the CDBG-I application failed, and urged staff to stress its importance to the County's legislators in Raleigh.",
+            "categories": [
+              "schools",
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Asked whether the City of Brevard and the Town of Rosman would submit their own funding applications.",
+            "categories": [
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Thanked TDA Director Clark Lovelace and his staff for their work and recognized the TDA board for supporting tourism across the County.",
+            "categories": [
+              "econ"
+            ]
+          },
+          {
+            "text": "Acknowledged the public concerns about Flock cameras but said the technology also has benefits, such as helping solve crimes and find missing or abducted children, and urged a balanced view that compares it with retail security cameras and police body cameras.",
+            "categories": [
+              "safety"
+            ]
+          }
+        ],
+        "motionsMade": 0,
+        "motionsSeconded": 3,
+        "externalRoles": []
+      },
+      "chappell": {
+        "topics": [
+          {
+            "text": "Asked whether Duke Energy had received no-concern determinations from the FCC and FAA for the tower.",
+            "categories": [
+              "infrastructure",
+              "safety"
+            ]
+          },
+          {
+            "text": "Said the tower applicant had addressed all four variance criteria and that the Board had the authority to grant the variance.",
+            "categories": [
+              "infrastructure",
+              "governance"
+            ]
+          },
+          {
+            "text": "Thanked Representative Ferguson for attending and staying more than three hours to hear issues affecting local governments.",
+            "categories": [
+              "governance"
+            ]
+          }
+        ],
+        "motionsMade": 7,
+        "motionsSeconded": 3,
+        "externalRoles": []
+      },
+      "dalton": {
+        "topics": [
+          {
+            "text": "Disclosed that he had talked with the Planning Board about the tower variance case.",
+            "categories": [
+              "governance"
+            ]
+          },
+          {
+            "text": "Asked whether Duke Energy had considered building the tower on higher ground on the property instead of in a low spot, noting that by his calculations the net height increase was about 70 feet.",
+            "categories": [
+              "infrastructure",
+              "environment"
+            ]
+          },
+          {
+            "text": "Noted that the courthouse project and how the County would pay for it had been discussed at length during the spring budget process, and said the financing resolution was the next step toward finishing the project.",
+            "categories": [
+              "fiscal",
+              "safety"
+            ]
+          }
+        ],
+        "motionsMade": 0,
+        "motionsSeconded": 4,
+        "externalRoles": []
+      },
+      "mckelvey": {
+        "topics": [
+          {
+            "text": "Disclosed that he had received emails about the tower variance case and had not replied to them.",
+            "categories": [
+              "governance"
+            ]
+          },
+          {
+            "text": "Asked how many towers would be needed to provide full capacity in the County if the variance were denied.",
+            "categories": [
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Asked whether the line-of-sight studies included work on site or only desk analysis, and said the answer eased his concern about the desk study's accuracy.",
+            "categories": [
+              "infrastructure"
+            ]
+          },
+          {
+            "text": "Asked whether the Planning Board's vote to deny the permit was unanimous and whether it supported the variance.",
+            "categories": [
+              "governance"
+            ]
+          },
+          {
+            "text": "Said granting the variance was better than requiring several towers of up to 180 feet across the mountaintops, and that it was the right action.",
+            "categories": [
+              "infrastructure",
+              "environment"
+            ]
+          },
+          {
+            "text": "Thanked residents who spoke during public comment and said that, although the Board has limited authority over the Sheriff's operations, it can voice public concerns and controls the budget.",
+            "categories": [
+              "governance",
+              "safety"
+            ]
+          },
+          {
+            "text": "Said his concerns about Flock cameras were not a personal criticism of Sheriff Chuck Owenby or a lack of support for law enforcement, but were about the technology and how future administrations could use it; he stressed protecting constitutional rights and said he would stand with the Constitution.",
+            "categories": [
+              "safety",
+              "governance"
+            ]
+          }
+        ],
+        "motionsMade": 1,
+        "motionsSeconded": 2,
+        "externalRoles": []
+      }
+    },
+    "publicComments": [
+      {
+        "speaker": "Janelle Arceneaux",
+        "summary": "Spoke at the tower variance hearing. She asked to become a party, saying she opposed the location and the variance because the tower would be an eyesore and could harm health. During public comment she said she owns property within sight of the site and was concerned about her mountain view. She questioned why the County would depart from its 180-foot height limit and land-use plan, and whether the extra height was justified for a difference of about 70 feet. She questioned the 100-foot fall radius and raised concerns about a 500-gallon propane tank 80 feet from the tower and nearby power circuits. She asked whether the tower's purpose was revenue for Duke's subsidiary PeakNet, and asked what microwave frequencies would be used, including whether 11,200 megahertz was harmful."
+      },
+      {
+        "speaker": "Joan Hardy",
+        "summary": "Spoke at the tower variance hearing. She asked whether several towers would be more reliable and how Duke Energy would maintain the tower if it iced over, noting that a taller tower in the County had once iced over and it took weeks for someone to climb it."
+      },
+      {
+        "speaker": "Peter Offen",
+        "summary": "Spoke at the courthouse financing hearing. He asked where the payments on the limited obligation bonds would come from, noting that although the bonds are secured by the property, payments would still have to come from County revenues."
+      },
+      {
+        "speaker": "Owen Carson",
+        "summary": "Spoke at the CDBG-I hearing. He said his twins in middle school will soon attend high school and asked how close the Brevard High School pump station is to failing. He said the County would not be in this position if commissioners had made timely decisions when they had money in hand. He raised concerns about the future of the BHS CTE wing and said he hoped the County would get both the CDBG-I and SRP funding."
+      },
+      {
+        "speaker": "Joan Hardy",
+        "summary": "During public comment, she raised cybersecurity concerns about the Flock license plate reader system, citing her experience with the Army's Intelligence and Electronics Warfare Agency. She warned of vulnerability to foreign adversaries and possible misuse to track officers, children and others, and questioned how securely the data is encrypted."
+      },
+      {
+        "speaker": "Ashley Hart",
+        "summary": "During public comment, she thanked the Sheriff's Office for its transparency portal, then raised concerns about what it reports: 13 cameras, 122 searches in 30 days, 1,251 hot list hits and data sharing with 2,612 agencies. She asked who authorized the data sharing. She said she was told by Chad Owen that system audits she requested in an August 20 records request would not be released, and asked how many hits led to arrests. She criticized the lack of a public forum and said she was disappointed the Board had funded the program."
+      },
+      {
+        "speaker": "Doug Powell",
+        "summary": "During public comment, he spoke about constitutional protections, recounted his experience of government authority during COVID-19 and cited Orwell's 1984 and remarks attributed to Flock's CEO. He argued that the ALPR system is mass surveillance that violates Fourth Amendment rights, and offered Board members free copies of 1984."
+      },
+      {
+        "speaker": "Jason Ball",
+        "summary": "During public comment, he asked the Board to require the Sheriff to hold a public hearing on the ALPR program and to consider withholding funding if one is not held. He suggested the money could be better spent raising deputy pay, and restated his opposition to the cameras."
+      },
+      {
+        "speaker": "Robert Jazowski",
+        "summary": "During public comment, he opposed the ALPR system as mass surveillance, compared the County with the part of New York he had moved from, disputed claims that the cameras only read plates and do not use AI, and raised concerns about misuse. He said he wanted the Sheriff to stop using the system through lawful means."
+      },
+      {
+        "speaker": "Owen Carson",
+        "summary": "During public comment, he called for a public process on the ALPR program. Speaking for residents of the Upper French Broad watershed, he said sediment from the County landfill keeps flowing from Browns Mill Creek into the French Broad River and that forthcoming DEQ reports would show the landfill's role. He invited commissioners on a canoe trip and urged the Board to stop work at the landfill until protections are in place and to reinstate the Transylvania Natural Resources Council."
+      },
+      {
+        "speaker": "David Morrow",
+        "summary": "During public comment, he praised the new audio-visual equipment in the chambers, suggested a larger font on the screens, and thanked the County for the upgrades."
+      },
+      {
+        "speaker": "Peter Offen",
+        "summary": "During public comment, he raised concerns about how Flock camera data is collected and shared with other agencies, saying his remarks were not directed at Sheriff Owenby. He asked how many plates the County's 13 cameras capture, objected that a camera had faced the Democratic Party headquarters for a year and a half, and asked the Board to pass public concerns on to the Sheriff."
+      },
+      {
+        "speaker": "Ashley Hart",
+        "summary": "During public comment, she asked that the Flock camera facing the Democratic Party headquarters be moved, saying that to her knowledge no camera faces the Republican Party headquarters and that the placement was unnecessary and inappropriate."
+      },
+      {
+        "speaker": "Owen Carson",
+        "summary": "During public comment, he praised the improved audio-visual system. He urged the Board to treat properties acquired through the Hazard Mitigation Grant Program as community resources rather than only lost tax revenue, possibly with land trust partners, suggesting uses such as small farms, pocket parks, pollinator meadows, rain gardens and solar installations."
+      },
+      {
+        "speaker": "Robert Jazowski",
+        "summary": "During public comment, he referred to handouts and raised concerns about artificial intelligence and predictive analytics in law enforcement, including AI-enabled Flock cameras and cloud data storage. He then began discussing the sheriff of Pinal County, Arizona, before his time ran out."
+      }
+    ],
+    "staffActivity": [
+      {
+        "name": "Julie Hooten",
+        "role": "County Attorney",
+        "items": [
+          "Explained quasi-judicial hearing procedures under Chapter 160D, including what a variance is, the evidence standards and who counts as a party.",
+          "Reviewed the four statutory variance criteria under N.C.G.S. § 160D-705(d) and noted that the applicant carries the burden of proof.",
+          "Reviewed the rules on impartiality, ex parte communications and conflicts of interest that apply to commissioners in quasi-judicial matters.",
+          "Advised the Board that it decides how much funding elected officials such as the Sheriff receive, but that the official decides how those funds are spent within the allocated budget."
+        ]
+      },
+      {
+        "name": "Ashley Minery",
+        "role": "Planning, Community Development and Transportation Director",
+        "items": [
+          "Presented the staff report on Duke Energy's August 3, 2026 tower application for Old Hendersonville Highway, which proposed a 330-foot tower against the ordinance's 180-foot limit.",
+          "Reported that the Planning Board denied the application on staff's recommendation because it did not meet the ordinance, but also voted to support the Board of Commissioners granting a variance.",
+          "Confirmed that the Planning Board had received the same information, though not the same slides, and clarified that its motion to deny was unanimous and included a statement supporting the variance."
+        ]
+      },
+      {
+        "name": "Jaime Laughter",
+        "role": "County Manager",
+        "items": [
+          "Told the Board that approving the tower variance would not change the ordinance or affect future requests, which are considered case by case.",
+          "Reported that other grant funds had paid for the finished design of the Brevard High School pump station and the start of construction, but about $1 million was still needed before bidding, and that the County's application covered only that pump station.",
+          "Reminded the Board that the Joint School Bond Project Committee would meet the next day, and noted that the CTE design will need approval from the Committee and the Board of Education, and that projects beyond 2028 must be considered in the coming year.",
+          "Explained that Davidson River School's needs had been removed from the current bond projects pending a Board of Education decision, and that no immediate repairs were needed.",
+          "Reported that courthouse bids came in higher than expected and that the architect was negotiating with bidders to lower costs.",
+          "Reported that the County was working to secure sites for two grant-funded communication towers.",
+          "Reported stormwater concerns at the finished landfill cell expansion and a meeting that day with DEQ and the engineer of record.",
+          "Reported that the watershed study was nearly complete and would be left at its current stage rather than filed with the State, because of funding changes.",
+          "Gave updates on the Boys and Girls Club/Gallimore Road sewer, the Pisgah Labs water and sewer extension, the housing projects and the streambank restoration work.",
+          "Reported that the Azalea sewer extension construction and the Calvert Road sewer project would come off the County's capital list because the City of Brevard and Town of Rosman will apply for that funding directly.",
+          "Reported that the Town of Rosman intends to seek CDBG-DR funding for an $8 million gap in an $18 million water and sewer project, and that a letter of support would come to the Board at its next meeting.",
+          "Reported on $2 million in reallocated State funding for EMS and fire services and $2 million allocated directly to Blue Ridge Community College's Transylvania campus.",
+          "Noted that FEMA requires structures with more than 50% damage to be brought into compliance within three years, which could require County enforcement if elevation grants are delayed.",
+          "Explained the County policy on delegating signature authority and recommended confirming the existing designated agents for hazard mitigation documents.",
+          "Noted that this would be the first time the County has issued limited obligation bonds.",
+          "Explained the NCACC federal legislative goals process, went over the Board's previously submitted goals and recommended that the Board submit proposals.",
+          "Gave an update on the 2026 Farm Bill provision that would give states another year to reduce SNAP payment error rates, and warned that the County could still face higher costs.",
+          "Reminded the Board that the next regular meeting is October 26 at 6:00 p.m.",
+          "Recognized Transylvania Public Health and Sarah Ritchie for national recognition from the Beaumont Foundation.",
+          "Urged residents to be ready to sustain their households for at least 72 hours in a storm and to visit Ready.gov."
+        ]
+      },
+      {
+        "name": "Meagan O'Neal",
+        "role": "Finance Director",
+        "items": [
+          "Presented the public hearing on a financing contract of up to $40 million for a new courthouse at 120 Public Safety Way, and explained how limited obligation bonds differ from general obligation bonds.",
+          "Explained that the preliminary resolution authorizes negotiating the financing, applying to the LGC, hiring a financing team and preparing the deed of trust, with payments made from annually appropriated General Fund revenues.",
+          "Outlined the expected schedule: final approving resolution in October, pricing in November and bond issuance in December.",
+          "Presented the Connestee Fire Rescue contract amendment, which replaces quarterly payments with documented monthly reimbursements for at least 18 months, until the department receives an unmodified audit opinion (the FY 2027 audit at the earliest).",
+          "Reported that staff had held four meetings with Connestee Fire Rescue, that its July reimbursement packet met the requirements, and that the department had approved and signed the amendment and appointed new officers."
+        ]
+      },
+      {
+        "name": "Jennifer Wright",
+        "role": "Director of Budget and Internal Projects",
+        "items": [
+          "Presented the CDBG-I application for up to $1 million for the Brevard High School Sewer Improvements Project, including its scope, its location in a census block group that is 58.50% low- and moderate-income, and that 66.08% of students qualify for free or reduced-price lunch.",
+          "Confirmed that no displacement or relocation would result and that the application would be submitted by September 30, 2026.",
+          "Explained that the Consent Agenda also included an NCDEQ SRP grant application, so the project could be considered under whichever program fits better."
+        ]
+      },
+      {
+        "name": "Clark Lovelace",
+        "role": "Tourism Development Authority Director",
+        "items": [
+          "Presented the TDA's FY 2025-26 annual report: marketing reached about 78 million people, more than $250,000 in local grants was awarded, and occupancy tax proceeds were just under $2 million, about 9% above FY 2024-25 but 3% below pre-Helene levels.",
+          "Reported that tourism generated nearly $190 million in the County and about $7.64 million in local tax revenue, that TDA fund balance grew by $71,000, and that Ecusta Trail project funds were deferred to a future year.",
+          "Discussed new state legislation on how occupancy tax can be spent, and the difficulties facing local outfitters and fishing guides."
+        ]
+      },
+      {
+        "name": "Beecher Allison",
+        "role": "Project Manager",
+        "items": [
+          "Reported that design of the BHS CTE grant project is continuing within its budget and will be coordinated with BHS Scope #2.",
+          "Reported that the BHS pump station drawings are complete but construction funding is still being secured.",
+          "Reported that the Rosman High School fuel tank is complete and that three more tanks will be bid in October.",
+          "Reported that GMP 1 summer work is nearly done, with punch list and closeout items remaining and a music room door at RES expected in October.",
+          "Reported that Blum Construction received a notice to proceed for the $22 million Rosman Area scope, starting in November, and that Brevard Area Schools work is expected in early 2028.",
+          "Reported that Step One bond work remains on track for completion by the end of 2028, excluding BHS bond work."
+        ]
+      },
+      {
+        "name": "Kevin Shook",
+        "role": "Emergency Management Director",
+        "items": [
+          "Gave an update on the Hurricane Helene Hazard Mitigation Grant Program: 32 applications were submitted, six were found ineligible, 11 have been found eligible, and acquisition proposals are being prepared for nine.",
+          "Reported that the County would lose an estimated $10,730.08 a year in tax revenue if all 11 owners accept, and that acquired land must be kept as open space and maintained by the County permanently, with FEMA approving any use.",
+          "Asked the Board to confirm himself as primary and Communications Director Cameron Sexton as secondary designated agents for signing hazard mitigation documents.",
+          "Explained that the State may transfer properties inside a municipality to that municipality, and that three parcels are in the City of Brevard."
+        ]
+      },
+      {
+        "name": "Nathanael Carver",
+        "role": "Information Technology Director",
+        "items": [
+          "Requested, through the consent agenda, permission to donate the decommissioned audio-visual equipment from the chambers to Transylvania County Schools."
+        ]
+      },
+      {
+        "name": "Sarah Tennyson Richey",
+        "role": "Regional Workforce Development Director",
+        "items": [
+          "Requested, through the consent agenda, approval to attend the 2026 APHA Annual Conference in San Antonio to present findings from the Social Vulnerability Index funding formula research."
+        ]
+      },
+      {
+        "name": "Jay Taylor",
+        "role": "DSS Special Counsel",
+        "items": [
+          "Requested, through the consent agenda, approval to attend the International Conference on Social Justice, Law Reform, and Policy Implementation in Atlanta on October 6–7, 2026."
+        ]
+      }
+    ],
+    "followUps": [
+      {
+        "id": "2026-09-28-fu-1",
+        "dateRaised": "2026-09-28",
+        "owner": "Meagan O'Neal",
+        "description": "Bring the final approving resolution for the new courthouse limited obligation bonds (up to $40 million) back to the Board in October. Final pricing is expected in November and bond issuance in December.",
+        "status": "open",
+        "type": "action_item",
+        "categories": [
+          "fiscal",
+          "safety"
+        ],
+        "relatedMeetingId": "2026-09-28"
+      },
+      {
+        "id": "2026-09-28-fu-2",
+        "dateRaised": "2026-09-28",
+        "owner": "Jaime Laughter",
+        "description": "Bring a letter of support for the Town of Rosman's CDBG-DR application for water and sewer improvements to the Board at its next meeting. The application covers an $8 million gap in an estimated $18 million project.",
+        "status": "open",
+        "type": "action_item",
+        "categories": [
+          "infrastructure",
+          "recovery"
+        ],
+        "relatedMeetingId": "2026-09-28"
+      },
+      {
+        "id": "2026-09-28-fu-3",
+        "dateRaised": "2026-09-28",
+        "owner": "Beecher Allison",
+        "description": "Include the removal and replacement of the remaining three school fuel storage tanks (TC Henderson, Rosman Elementary and Rosman High) in the October bid process.",
+        "status": "open",
+        "type": "action_item",
+        "categories": [
+          "schools"
+        ],
+        "relatedMeetingId": "2026-09-28"
+      },
+      {
+        "id": "2026-09-28-fu-4",
+        "dateRaised": "2026-09-28",
+        "owner": "staff",
+        "description": "Continue advertising for applicants to fill the two vacancies on the Parks and Recreation Commission.",
+        "status": "open",
+        "type": "ongoing",
+        "categories": [
+          "community",
+          "governance"
+        ],
+        "relatedMeetingId": "2026-09-28"
+      },
+      {
+        "id": "2026-09-28-fu-5",
+        "dateRaised": "2026-09-28",
+        "owner": "staff",
+        "description": "Bring the BHS Career and Technical Education project design to the Joint School Bond Project Committee for approval. The Board of Education must also approve the appearance of the new construction.",
+        "status": "open",
+        "type": "action_item",
+        "categories": [
+          "schools"
+        ],
+        "relatedMeetingId": "2026-09-28"
+      },
+      {
+        "id": "2026-09-28-fu-6",
+        "dateRaised": "2026-09-28",
+        "owner": "staff",
+        "description": "Continue monitoring Davidson River School during its expected two additional years of use, and discuss its needs as the Joint School Bond Project Committee considers future projects.",
+        "status": "open",
+        "type": "ongoing",
+        "categories": [
+          "schools"
+        ],
+        "relatedMeetingId": "2026-09-28"
+      }
+    ],
+    "sourceUrl": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-09-28%20reg%20mtg%20_%20PH%20_3_.pdf",
+    "agendaUrl": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/agendas/2026-09-28%20BOC%20Agenda.pdf"
+  },
+  "resolvedFollowUps": [
+    {
+      "id": "2026-08-24-fu-1",
+      "status": "resolved",
+      "resolution": "Finance Director Meagan O'Neal presented the Connestee Fire Rescue contract amendment. It replaces quarterly payments with monthly reimbursement-based payments for at least 18 months, until an unmodified audit opinion is received. The Board approved it unanimously, and Connestee Fire Rescue had already approved and signed it."
+    },
+    {
+      "id": "2026-08-24-fu-2",
+      "status": "in_progress",
+      "resolution": "Ms. O'Neal reported that she reviewed the department's July reimbursement packet and confirmed it included the documentation the amendment requires. The department has provided updated information and policies for review. Monthly monitoring under the approved amendment begins next."
+    },
+    {
+      "id": "2026-08-24-fu-3",
+      "status": "resolved",
+      "resolution": "After the statutory notice was posted, the Board adopted Resolution #33-2026 on the consent agenda. It approves donating the surplus audio-visual equipment to Transylvania County Schools at no cost."
+    },
+    {
+      "id": "2026-06-22-fu-5",
+      "status": "in_progress",
+      "resolution": "The Manager reported that the landfill cell contractor had demobilized after substantial completion. The County still had concerns about stormwater conditions at the site and was coordinating with NCDEQ, the engineer and the contractor. A meeting with DEQ and the engineer of record took place earlier that day."
+    },
+    {
+      "id": "2026-06-22-fu-7",
+      "status": "in_progress",
+      "resolution": "The Board held a public hearing on a CDBG-I application of up to $1 million for the Brevard High School Sewer Improvements Project. On the consent agenda it also adopted resolutions for that application and a $1 million NCDEQ Division of Water Infrastructure application. Both are being pursued to cover the remaining construction funding."
+    },
+    {
+      "id": "2026-07-13-fu-4",
+      "status": "in_progress",
+      "resolution": "The Manager reported that State guidance directed the City of Brevard to apply directly for Azalea sewer extension construction funding. As a result, the Azalea construction project will be removed from the County's capital list. The Azalea design, funded by a Dogwood Health Trust grant, stays on the list."
+    },
+    {
+      "id": "2026-06-22-fu-8",
+      "status": "in_progress",
+      "resolution": "The Manager reported that State guidance directed the Town of Rosman to apply directly for Calvert Road sewer extension design and construction funding. The project will be removed from the County's capital project list."
+    },
+    {
+      "id": "2026-03-09-fu-3",
+      "status": "in_progress",
+      "resolution": "The Manager reported that Representative Ferguson had been in contact with the City of Brevard and the Town of Rosman about direct State funding for the Azalea and Calvert Road projects. The Board is to consider a letter of support for Rosman's CDBG-DR application at its next meeting."
+    },
+    {
+      "id": "2026-07-13-fu-5",
+      "status": "in_progress",
+      "resolution": "The Manager reported that a meeting with the City, Land of Sky and the project engineer on the Pisgah Labs Water and Sewer Extension was scheduled for later that week."
+    },
+    {
+      "id": "2026-08-24-fu-8",
+      "status": "in_progress",
+      "resolution": "The Manager reported that the County was still working to secure sites for the two grant-funded communication towers and that more grant funding may be available. The exact locations were not provided."
+    },
+    {
+      "id": "2024-04-22-fu-1",
+      "status": "in_progress",
+      "resolution": "The Manager gave the monthly countywide capital projects update, covering the courthouse, communication towers, landfill, watershed study, sewer, housing and grant funding items."
+    },
+    {
+      "id": "2024-06-24-fu-1",
+      "status": "in_progress",
+      "resolution": "The Manager gave the countywide capital projects update at the Board's September 28 meeting."
+    },
+    {
+      "id": "2025-05-12-fu-5",
+      "status": "in_progress",
+      "resolution": "Project Manager Beecher Allison gave the monthly school capital projects update. It covered the CTE grant project, the BHS infrastructure project, fuel tank replacement, GMP 1 closeout and the remaining bond work."
+    },
+    {
+      "id": "2026-04-27-fu-1",
+      "status": "resolved",
+      "resolution": "Mr. Allison reported that the final owner review of the Rosman Area scope was received on August 25 and that pricing for the full scope was within budget. A notice to proceed was issued to Blum Construction by August 31, with GMP 2 construction scheduled to begin in November."
+    },
+    {
+      "id": "2025-12-08-fu-7",
+      "status": "in_progress",
+      "resolution": "Rosman Area pricing came in within budget and the notice to proceed was issued. The remaining work at the Brevard Area Schools and BHS Scope #2 continues through design and pricing."
+    },
+    {
+      "id": "2026-03-23-fu-5",
+      "status": "in_progress",
+      "resolution": "The Manager reported that courthouse bids came in higher than expected. The architect was negotiating with bidders to reduce costs, and more information will be provided as the review continues."
+    },
+    {
+      "id": "2025-10-13-fu-2",
+      "status": "in_progress",
+      "resolution": "After a public hearing, the Board adopted a preliminary resolution for up to $40 million in limited obligation bonds for the new courthouse. It authorizes the Manager and Finance Director to apply to the LGC and retain a financing team."
+    },
+    {
+      "id": "2026-06-08-fu-3",
+      "status": "in_progress",
+      "resolution": "Emergency Management Director Kevin Shook reported that 11 applicants meet the hazard mitigation eligibility requirements. Acquisition proposals are being prepared for nine of them, and at least two have received their packages for review."
+    },
+    {
+      "id": "2026-06-22-fu-6",
+      "status": "in_progress",
+      "resolution": "The Manager reported that work was underway through the Emergency Watershed Protection program, with four Helene-related projects confirmed. StRAP blockage-removal funds were being processed through Soil and Water Conservation."
+    }
+  ],
+  "newThreads": [
+    {
+      "id": "brevard-high-school-sewer-pump-station",
+      "title": "Brevard High School Sewer Line and Pump Station Replacement",
+      "categories": [
+        "infrastructure",
+        "schools"
+      ],
+      "summary": "The Board held a public hearing on a CDBG-I application of up to $1 million and adopted resolutions for that application and a $1 million NCDEQ Division of Water Infrastructure application. Design is complete, and about $1 million in construction funding is still needed before the project can be bid."
+    },
+    {
+      "id": "hazard-mitigation-property-acquisitions",
+      "title": "Hurricane Helene Hazard Mitigation Grant Program Property Acquisitions",
+      "categories": [
+        "recovery",
+        "environment"
+      ],
+      "summary": "Emergency Management Director Kevin Shook reported that 11 of 32 applicants are eligible and acquisition proposals are being prepared. If all 11 owners accept, the County would lose an estimated $10,730.08 a year in tax revenue and would have to maintain the properties permanently. The Board confirmed Mr. Shook and Cameron Sexton as the designated signing agents."
+    }
+  ],
+  "threadUpdates": [
+    {
+      "id": "connestee-fire-rescue-contract",
+      "summary": "The Board unanimously approved a contract amendment requiring monthly reimbursement-based payments with full documentation for at least 18 months, until an unmodified audit opinion is received. The FY 2027 audit is the earliest that could qualify."
+    },
+    {
+      "id": "courthouse-renovation-project",
+      "summary": "The Board held a public hearing and adopted a preliminary resolution authorizing negotiation of up to $40 million in limited obligation bonds for the new courthouse at 120 Public Safety Way. The Manager reported that bids came in higher than expected and the architect was negotiating with bidders."
+    },
+    {
+      "id": "education-capital-projects",
+      "summary": "Project Manager Beecher Allison reported that GMP 1 is nearing closeout and that GMP 2 (Rosman Area, $22 million) has a notice to proceed with construction starting in November. Step One bond work, not counting BHS, remains on track for completion by the end of 2028."
+    },
+    {
+      "id": "bhs-cte-wing",
+      "summary": "LS3P, Blum and school staff are developing the CTE design within budget, to be coordinated with BHS Scope #2. The completion date for the full CTE project is still being determined. The design will go to the Joint School Bond Project Committee, and the Board of Education must approve the appearance of the new construction."
+    },
+    {
+      "id": "joint-school-bond-committee",
+      "summary": "The Manager announced the Committee's quarterly meeting for the next day and said the Committee would need to begin considering projects beyond 2028 in the coming year."
+    },
+    {
+      "id": "flock-license-plate-reader-cameras",
+      "summary": "The County Attorney advised that the Board sets the Sheriff's funding but the Sheriff decides how allocated funds are spent. Several residents spoke against the Flock ALPR system and asked for a public hearing. Vice Chair Chapman described the benefits of the technology, while Commissioner McKelvey voiced constitutional concerns."
+    },
+    {
+      "id": "landfill-cell-expansion",
+      "summary": "The Manager reported substantial completion but continuing stormwater concerns, and coordination with NCDEQ, the engineer and the contractor. In public comment, Owen Carson said sediment from the landfill continues to reach the French Broad River."
+    },
+    {
+      "id": "watershed-study",
+      "summary": "The Manager reported the study was nearing completion. Because of funding changes and the year-end timeline, the County plans to leave it at its current stage rather than file it with the State."
+    },
+    {
+      "id": "helene-streambank-restoration",
+      "summary": "Four Emergency Watershed Protection projects were confirmed, and StRAP blockage-removal funds were being processed through Soil and Water Conservation."
+    },
+    {
+      "id": "public-safety-communication-towers",
+      "summary": "The County was working to secure sites for two grant-funded towers, and additional grant funding may be available."
+    },
+    {
+      "id": "infrastructure-grant-allocation",
+      "summary": "State guidance directed the City of Brevard and the Town of Rosman to apply directly for Azalea and Calvert Road sewer construction funding. Both projects will be removed from the County's capital list, except the Dogwood-funded Azalea design."
+    },
+    {
+      "id": "rosman-infrastructure-projects",
+      "summary": "The Town of Rosman plans to apply in the second round of CDBG-DR funding to cover an $8 million gap in an $18 million water and sewer project. The Board is to consider a letter of support at its next meeting. Calvert Road funding will go directly to the Town."
+    },
+    {
+      "id": "pisgah-labs-utility-expansion",
+      "summary": "A meeting with the City, Land of Sky and the project engineer on the Pisgah Labs water and sewer extension was scheduled for later that week."
+    },
+    {
+      "id": "housing-study-implementation",
+      "summary": "The Manager reported that the Housing Assistance Corporation and Habitat for Humanity design-and-construction projects and the Azalea project design were in the contracting stage."
+    },
+    {
+      "id": "ncacc-legislative-goals-submission",
+      "summary": "The Board voted unanimously to resubmit its previous federal legislative goals to NCACC by the October 2 deadline. The goals cover fair market rent, PILT, school resource officers, government shutdowns, preventative programs, Stepping Up, broadband and unfunded mandates."
+    },
+    {
+      "id": "snap-cost-shift",
+      "summary": "The Manager reported that the Senate Agriculture Committee advanced a 2026 Farm Bill provision giving states an additional year to reduce SNAP error rates. The provision has not passed the full Senate or the House, so the County could still face increased costs next budget cycle."
+    },
+    {
+      "id": "av-system-upgrade-chambers",
+      "summary": "The Board approved donating the decommissioned audio-visual equipment to Transylvania County Schools, and members of the public complimented the new system."
+    },
+    {
+      "id": "blue-ridge-community-college-campus",
+      "summary": "The Manager reported that $2 million in reallocated State funding had been allocated directly to Blue Ridge Community College for its Transylvania County campus. The County was coordinating with Dr. Leatherwood while awaiting more information."
+    }
+  ],
+  "extraction": {
+    "model": "claude-opus-5-5",
+    "extractedAt": "2026-12-02T09:17:19.863Z",
+    "revised": true,
+    "warnings": []
+  }
+}
